@@ -1,23 +1,23 @@
 [
  {
-  "title": "I tested Context7 on 6 libraries that changed in 2026",
-  "url": "https://thegdsks.com/blog/context7-six-libraries-coding-agent-benchmark",
+  "title": "thesvg passes 8,000 icons: brand logos, cloud diagrams, flags and UI icons",
+  "url": "https://thesvg.org/blog/8000-icons",
+  "source": "thesvg.org",
+  "date": "Dec 2",
+  "image": "https://thesvg.org/og-image.png"
+ },
+ {
+  "title": "My nightly backup job had been green for months. I never restored it once.",
+  "url": "https://thegdsks.com/writing/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
   "source": "thegdsks.com",
-  "date": "Nov 24",
-  "image": "https://thegdsks.com/images/blog/context7-six-libraries/post-cover.png"
+  "date": "Dec 1",
+  "image": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/nwnbzyqz70xv5bogwgpo.png"
  },
  {
-  "title": "Deploy Django With Docker on a VPS: Health Checks, Rollback",
-  "url": "https://levelrail.com/blog/deploy-django-docker-vps/",
-  "source": "levelrail.com",
-  "date": "Nov 21",
-  "image": "https://levelrail.com/og/blog/deploy-django-docker-vps.png"
- },
- {
-  "title": "Calif Says AI Found Java4Shell (CVE-2026-114938) in an Hour for Under $200",
-  "url": "https://dev.to/thegdsks/calif-says-ai-found-java4shell-in-an-hour-for-under-200-ghh",
+  "title": "My nightly backup job had been green for months. I never restored it once.",
+  "url": "https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
   "source": "dev.to",
-  "date": "Nov 18",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frq362t0kvqvwshhakpy4.png"
+  "date": "Dec 1",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnwnbzyqz70xv5bogwgpo.png"
  }
 ]
