@@ -1,23 +1,23 @@
 [
  {
+  "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
+  "url": "https://thegdsks.com/writing/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
+  "source": "thegdsks.com",
+  "date": "Dec 3",
+  "image": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/57rt56g0gqpy1qod2aje.png"
+ },
+ {
+  "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
+  "url": "https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
+  "source": "dev.to",
+  "date": "Dec 3",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F57rt56g0gqpy1qod2aje.png"
+ },
+ {
   "title": "thesvg passes 8,000 icons: brand logos, cloud diagrams, flags and UI icons",
   "url": "https://thesvg.org/blog/8000-icons",
   "source": "thesvg.org",
   "date": "Dec 2",
   "image": "https://thesvg.org/og-image.png"
- },
- {
-  "title": "My nightly backup job had been green for months. I never restored it once.",
-  "url": "https://thegdsks.com/writing/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
-  "source": "thegdsks.com",
-  "date": "Dec 1",
-  "image": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/nwnbzyqz70xv5bogwgpo.png"
- },
- {
-  "title": "My nightly backup job had been green for months. I never restored it once.",
-  "url": "https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
-  "source": "dev.to",
-  "date": "Dec 1",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnwnbzyqz70xv5bogwgpo.png"
  }
 ]

@@ -24,7 +24,7 @@
 <summary><img src="profile/studio/out/header-releases.svg" alt="Recent releases" width="100%" /></summary>
 
 <!-- RELEASES:START -->
-<p align="center"><a href="https://github.com/glincker/levelrail/releases/tag/v1.5.19"><img src="profile/studio/out/release-0.svg" alt="Levelrail v1.5.19, Dec 3" width="33.3%" /></a><a href="https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.0"><img src="profile/studio/out/release-1.svg" alt="theSVG v4.1.0, Dec 2" width="33.3%" /></a><a href="https://github.com/glincker/theauth/releases/tag/v1.2.0"><img src="profile/studio/out/release-2.svg" alt="theAuth v1.2.0, Oct 17" width="33.3%" /></a></p>
+<p align="center"><a href="https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.1"><img src="profile/studio/out/release-0.svg" alt="theSVG v4.1.1, Dec 3" width="33.3%" /></a><a href="https://github.com/glincker/levelrail/releases/tag/v1.5.19"><img src="profile/studio/out/release-1.svg" alt="Levelrail v1.5.19, Dec 3" width="33.3%" /></a><a href="https://github.com/glincker/theauth/releases/tag/v1.2.0"><img src="profile/studio/out/release-2.svg" alt="theAuth v1.2.0, Oct 17" width="33.3%" /></a></p>
 <!-- RELEASES:END -->
 
 </details>
@@ -33,7 +33,7 @@
 <summary><img src="profile/studio/out/header-writing.svg" alt="Latest writing" width="100%" /></summary>
 
 <!-- WRITING:START -->
-<p align="center"><a href="https://thesvg.org/blog/8000-icons"><img src="profile/studio/out/writing-0.svg" alt="thesvg passes 8,000 icons: brand logos, cloud diagrams, flags and UI icons" width="33.3%" /></a><a href="https://thegdsks.com/writing/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg"><img src="profile/studio/out/writing-1.svg" alt="My nightly backup job had been green for months. I never restored it once." width="33.3%" /></a><a href="https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg"><img src="profile/studio/out/writing-2.svg" alt="My nightly backup job had been green for months. I never restored it once." width="33.3%" /></a></p>
+<p align="center"><a href="https://thegdsks.com/writing/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168"><img src="profile/studio/out/writing-0.svg" alt="I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit" width="33.3%" /></a><a href="https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168"><img src="profile/studio/out/writing-1.svg" alt="I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit" width="33.3%" /></a><a href="https://thesvg.org/blog/8000-icons"><img src="profile/studio/out/writing-2.svg" alt="thesvg passes 8,000 icons: brand logos, cloud diagrams, flags and UI icons" width="33.3%" /></a></p>
 <!-- WRITING:END -->
 
 </details>
@@ -59,7 +59,7 @@
 Software architect and open source maintainer building developer infrastructure in public, used by millions of developers every month. Next up: robotics. Also found as [@thegdsks](https://thegdsks.com) and GDS K S. Tagline: Building What Matters.
 
 **Numbers, refreshed daily:** <!-- STATS:START -->
-`4.6K+ GitHub stars` | `858K+ monthly npm downloads` | `117+ packages` | `16.9M+ monthly jsDelivr hits`
+`4.6K+ GitHub stars` | `865.3K+ monthly npm downloads` | `117+ packages` | `17.2M+ monthly jsDelivr hits`
 <!-- STATS:END -->
 
 **Products**
