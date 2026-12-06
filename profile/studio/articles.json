@@ -1,5 +1,12 @@
 [
  {
+  "title": "Levelrail for Mac 0.1.0: your deploy platform on your own Mac",
+  "url": "https://levelrail.com/blog/levelrail-for-mac-0-1-0/",
+  "source": "levelrail.com",
+  "date": "Dec 5",
+  "image": "https://levelrail.com/og/blog/levelrail-for-mac-0-1-0.png"
+ },
+ {
   "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
   "url": "https://thegdsks.com/writing/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
   "source": "thegdsks.com",
@@ -12,12 +19,5 @@
   "source": "dev.to",
   "date": "Dec 3",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F57rt56g0gqpy1qod2aje.png"
- },
- {
-  "title": "thesvg passes 8,000 icons: brand logos, cloud diagrams, flags and UI icons",
-  "url": "https://thesvg.org/blog/8000-icons",
-  "source": "thesvg.org",
-  "date": "Dec 2",
-  "image": "https://thesvg.org/og-image.png"
  }
 ]

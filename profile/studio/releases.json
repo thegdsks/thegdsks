@@ -2,8 +2,15 @@
  {
   "product": "levelrail",
   "name": "Levelrail",
-  "version": "desktop/v0.1.0",
-  "url": "https://github.com/glincker/levelrail/releases/tag/desktop/v0.1.0",
+  "version": "v1.6.0",
+  "url": "https://github.com/glincker/levelrail/releases/tag/v1.6.0",
+  "date": "Dec 5"
+ },
+ {
+  "product": "theauth",
+  "name": "theAuth",
+  "version": "v2.1.0",
+  "url": "https://github.com/glincker/theauth/releases/tag/v2.1.0",
   "date": "Dec 5"
  },
  {
@@ -12,12 +19,5 @@
   "version": "v4.1.1",
   "url": "https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.1",
   "date": "Dec 3"
- },
- {
-  "product": "theauth",
-  "name": "theAuth",
-  "version": "v1.2.0",
-  "url": "https://github.com/glincker/theauth/releases/tag/v1.2.0",
-  "date": "Oct 17"
  }
 ]
