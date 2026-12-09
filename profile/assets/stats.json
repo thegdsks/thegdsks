@@ -1,46 +1,46 @@
 {
-  "stars": 4798,
+  "stars": 4840,
   "repos": 88,
   "packages": 117,
-  "month": 834852,
-  "year": 3324758,
-  "cdn": 18148527,
-  "updated": "2026-12-08",
+  "month": 850067,
+  "year": 3378488,
+  "cdn": 19057830,
+  "updated": "2026-12-09",
   "projects": [
     {
       "id": "thesvg",
-      "stars": 3142,
-      "month": 563229
+      "stars": 3156,
+      "month": 573700
     },
     {
       "id": "theauth",
       "stars": 24,
-      "month": 11608
+      "month": 12273
     },
     {
       "id": "levelrail",
-      "stars": 371,
+      "stars": 395,
       "month": 0
     },
     {
       "id": "stacklit",
-      "stars": 136,
-      "month": 932
+      "stars": 137,
+      "month": 748
     },
     {
       "id": "glinui",
-      "stars": 45,
-      "month": 10277
+      "stars": 46,
+      "month": 10113
     },
     {
       "id": "profclaw",
       "stars": 18,
-      "month": 136
+      "month": 138
     },
     {
       "id": "askverdict",
       "stars": 2,
-      "month": 211
+      "month": 220
     },
     {
       "id": "modern-cli",
