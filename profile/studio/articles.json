@@ -1,23 +1,23 @@
 [
  {
-  "title": "Deploy Docker Compose to a VPS with rollback and health checks",
-  "url": "https://dev.to/thegdsks/deploy-docker-compose-to-a-vps-with-rollback-and-health-checks-4l0b",
+  "title": "Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative",
+  "url": "https://thegdsks.com/writing/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip",
+  "source": "thegdsks.com",
+  "date": "Dec 10",
+  "image": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/77rgaqx2c7gn9gu1g866.png"
+ },
+ {
+  "title": "Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative",
+  "url": "https://dev.to/thegdsks/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip",
   "source": "dev.to",
-  "date": "Dec 9",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F818ko1cpwxwhwram0lu3.png"
+  "date": "Dec 10",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F77rgaqx2c7gn9gu1g866.png"
  },
  {
-  "title": "Documenso vs DocuSeal: which to self host for signing",
-  "url": "https://levelrail.com/blog/documenso-vs-docuseal/",
+  "title": "Best Coolify Alternatives in 2026: 7 Self-Hosted and Managed Options",
+  "url": "https://levelrail.com/blog/best-coolify-alternatives/",
   "source": "levelrail.com",
-  "date": "Dec 8",
-  "image": "https://levelrail.com/og/blog/documenso-vs-docuseal.png"
- },
- {
-  "title": "One app, three clouds: drawing architecture diagrams with real service icons",
-  "url": "https://thesvg.org/blog/cloud-architecture-diagrams",
-  "source": "thesvg.org",
-  "date": "Dec 8",
-  "image": "https://thesvg.org/blog/cloud-architecture-diagrams-og.png"
+  "date": "Dec 9",
+  "image": "https://levelrail.com/og/blog/best-coolify-alternatives.png"
  }
 ]
