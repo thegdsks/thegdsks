@@ -33,7 +33,7 @@
 <summary><img src="profile/studio/out/header-writing.svg" alt="Latest writing" width="100%" /></summary>
 
 <!-- WRITING:START -->
-<p align="center"><a href="https://thegdsks.com/writing/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip"><img src="profile/studio/out/writing-0.svg" alt="Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative" width="33.3%" /></a><a href="https://dev.to/thegdsks/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip"><img src="profile/studio/out/writing-1.svg" alt="Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative" width="33.3%" /></a><a href="https://levelrail.com/blog/best-coolify-alternatives/"><img src="profile/studio/out/writing-2.svg" alt="Best Coolify Alternatives in 2026: 7 Self-Hosted and Managed Options" width="33.3%" /></a></p>
+<p align="center"><a href="https://dev.to/thegdsks/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip"><img src="profile/studio/out/writing-0.svg" alt="Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative" width="33.3%" /></a><a href="https://levelrail.com/blog/best-coolify-alternatives/"><img src="profile/studio/out/writing-1.svg" alt="Best Coolify Alternatives in 2026: 7 Self-Hosted and Managed Options" width="33.3%" /></a><a href="https://thesvg.org/blog/cloud-architecture-diagrams"><img src="profile/studio/out/writing-2.svg" alt="One app, three clouds: drawing architecture diagrams with real service icons" width="33.3%" /></a></p>
 <!-- WRITING:END -->
 
 </details>
@@ -59,7 +59,7 @@
 Software architect and open source maintainer building developer infrastructure in public, used by millions of developers every month. Next up: robotics. Also found as [@thegdsks](https://thegdsks.com) and GDS K S. Tagline: Building What Matters.
 
 **Numbers, refreshed daily:** <!-- STATS:START -->
-`4.9K+ GitHub stars` | `816.1K+ monthly npm downloads` | `123+ packages` | `19.5M+ monthly jsDelivr hits`
+`5K+ GitHub stars` | `799.5K+ monthly npm downloads` | `123+ packages` | `20.1M+ monthly jsDelivr hits`
 <!-- STATS:END -->
 
 **Products**
