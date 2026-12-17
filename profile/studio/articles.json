@@ -1,23 +1,23 @@
 [
  {
+  "title": "Keep your private notes out of a shared git repo in 5 minutes",
+  "url": "https://thegdsks.com/writing/keep-your-private-notes-out-of-a-shared-git-repo-in-5-minutes-3ggl",
+  "source": "thegdsks.com",
+  "date": "Dec 16",
+  "image": "https://raw.githubusercontent.com/glincker/git-incognito/main/docs/assets/devto/cover-five-minutes.jpg"
+ },
+ {
+  "title": "Keep your private notes out of a shared git repo in 5 minutes",
+  "url": "https://dev.to/thegdsks/keep-your-private-notes-out-of-a-shared-git-repo-in-5-minutes-3ggl",
+  "source": "dev.to",
+  "date": "Dec 16",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fglincker%2Fgit-incognito%2Fmain%2Fdocs%2Fassets%2Fdevto%2Fcover-five-minutes.jpg"
+ },
+ {
   "title": "The Brand Logos That Changed in 2026: theSVG Year in Review",
   "url": "https://thesvg.org/blog/brand-logos-that-changed-in-2026",
   "source": "thesvg.org",
   "date": "Dec 15",
   "image": "https://thesvg.org/og-logos-2026.png"
- },
- {
-  "title": "Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative",
-  "url": "https://thegdsks.com/writing/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip",
-  "source": "thegdsks.com",
-  "date": "Dec 10",
-  "image": "https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/77rgaqx2c7gn9gu1g866.png"
- },
- {
-  "title": "Deploy a Next.js App on Your Own Server: A Self-Hosted Vercel Alternative",
-  "url": "https://dev.to/thegdsks/deploy-a-nextjs-app-on-your-own-server-a-self-hosted-vercel-alternative-11ip",
-  "source": "dev.to",
-  "date": "Dec 10",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F77rgaqx2c7gn9gu1g866.png"
  }
 ]
