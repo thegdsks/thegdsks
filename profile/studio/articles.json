@@ -1,13 +1,6 @@
 [
  {
   "title": "Keep your private notes out of a shared git repo in 5 minutes",
-  "url": "https://thegdsks.com/writing/keep-your-private-notes-out-of-a-shared-git-repo-in-5-minutes-3ggl",
-  "source": "thegdsks.com",
-  "date": "Dec 16",
-  "image": "https://raw.githubusercontent.com/glincker/git-incognito/main/docs/assets/devto/cover-five-minutes.jpg"
- },
- {
-  "title": "Keep your private notes out of a shared git repo in 5 minutes",
   "url": "https://dev.to/thegdsks/keep-your-private-notes-out-of-a-shared-git-repo-in-5-minutes-3ggl",
   "source": "dev.to",
   "date": "Dec 16",
@@ -19,5 +12,12 @@
   "source": "thesvg.org",
   "date": "Dec 15",
   "image": "https://thesvg.org/og-logos-2026.png"
+ },
+ {
+  "title": "Best Coolify Alternatives in 2026: 7 Self-Hosted and Managed Options",
+  "url": "https://levelrail.com/blog/best-coolify-alternatives/",
+  "source": "levelrail.com",
+  "date": "Dec 9",
+  "image": "https://levelrail.com/og/blog/best-coolify-alternatives.png"
  }
 ]
