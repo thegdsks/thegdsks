@@ -24,7 +24,7 @@
 <summary><img src="profile/studio/out/header-releases.svg" alt="Recent releases" width="100%" /></summary>
 
 <!-- RELEASES:START -->
-<p align="center"><a href="https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.7"><img src="profile/studio/out/release-0.svg" alt="theSVG v4.1.7, Dec 19" width="33.3%" /></a><a href="https://github.com/glincker/levelrail/releases/tag/v1.8.1"><img src="profile/studio/out/release-1.svg" alt="Levelrail v1.8.1, Dec 18" width="33.3%" /></a><a href="https://github.com/glincker/theauth/releases/tag/v2.1.1"><img src="profile/studio/out/release-2.svg" alt="theAuth v2.1.1, Dec 13" width="33.3%" /></a></p>
+<p align="center"><a href="https://github.com/glincker/levelrail/releases/tag/v1.8.2"><img src="profile/studio/out/release-0.svg" alt="Levelrail v1.8.2, Dec 19" width="33.3%" /></a><a href="https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.7"><img src="profile/studio/out/release-1.svg" alt="theSVG v4.1.7, Dec 19" width="33.3%" /></a><a href="https://github.com/glincker/theauth/releases/tag/v2.1.1"><img src="profile/studio/out/release-2.svg" alt="theAuth v2.1.1, Dec 13" width="33.3%" /></a></p>
 <!-- RELEASES:END -->
 
 </details>
@@ -59,7 +59,7 @@
 Software architect and open source maintainer building developer infrastructure in public, used by millions of developers every month. Next up: robotics. Also found as [@thegdsks](https://thegdsks.com) and GDS K S. Tagline: Building What Matters.
 
 **Numbers, refreshed daily:** <!-- STATS:START -->
-`5.3K+ GitHub stars` | `816.7K+ monthly npm downloads` | `130+ packages` | `20.5M+ monthly jsDelivr hits`
+`5.4K+ GitHub stars` | `799.4K+ monthly npm downloads` | `130+ packages` | `20.1M+ monthly jsDelivr hits`
 <!-- STATS:END -->
 
 **Products**
