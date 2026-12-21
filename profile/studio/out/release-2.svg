@@ -20,5 +20,5 @@
 <text x="92" y="48" font-family="M, ui-monospace, Menlo, monospace" font-weight="500" font-size="11" letter-spacing="1.8" fill="#9C9C92">THEAUTH</text>
 <text x="92" y="86" font-family="I, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="600" font-size="38" letter-spacing="-1.4" fill="#F4F4F1">v2.1.1</text>
 <text x="28" y="122" font-family="M, ui-monospace, Menlo, monospace" font-weight="500" font-size="12" letter-spacing="1.2" fill="#C9C9BF">DEC 13</text>
-<rect x="314" y="30" width="56" height="22" rx="11" fill="#06B6D4"/><circle class="pl" style="animation-duration:2.37s;animation-delay:0.13s" cx="327" cy="41" r="3.5" fill="#0B0B09"/><text x="335" y="45" font-family="M, ui-monospace, Menlo, monospace" font-weight="500" font-size="10" letter-spacing="1.2" fill="#0B0B09">NEW</text>
+
 <g class="nu" style="animation-duration:2.39s;animation-delay:1.44s"><path d="M348 118h14m-5 -5l5 5l-5 5" fill="none" stroke="#06B6D4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g></g></g></svg>
