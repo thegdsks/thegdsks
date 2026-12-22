@@ -1,5 +1,12 @@
 [
  {
+  "title": "Find brand SVG logos faster: brand-first search on theSVG",
+  "url": "https://thesvg.org/blog/brand-first-icon-search",
+  "source": "thesvg.org",
+  "date": "Dec 22",
+  "image": "https://thesvg.org/og-image.png"
+ },
+ {
   "title": "Keep your private notes out of a shared git repo in 5 minutes",
   "url": "https://thegdsks.com/writing/keep-your-private-notes-out-of-a-shared-git-repo-in-5-minutes-3ggl",
   "source": "thegdsks.com",
@@ -12,12 +19,5 @@
   "source": "dev.to",
   "date": "Dec 16",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fglincker%2Fgit-incognito%2Fmain%2Fdocs%2Fassets%2Fdevto%2Fcover-five-minutes.jpg"
- },
- {
-  "title": "The Brand Logos That Changed in 2026: theSVG Year in Review",
-  "url": "https://thesvg.org/blog/brand-logos-that-changed-in-2026",
-  "source": "thesvg.org",
-  "date": "Dec 15",
-  "image": "https://thesvg.org/og-logos-2026.png"
  }
 ]
