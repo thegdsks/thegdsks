@@ -1,17 +1,17 @@
 [
  {
-  "title": "Run your own apps on a Synology NAS with Levelrail",
-  "url": "https://thegdsks.com/writing/run-your-own-apps-on-a-synology-nas-with-levelrail-44l4",
+  "title": "Levelrail 2.0: a self-hosted Coolify alternative",
+  "url": "https://thegdsks.com/writing/levelrail-20-a-self-hosted-coolify-alternative-1bjn",
   "source": "thegdsks.com",
-  "date": "Dec 22",
-  "image": "https://raw.githubusercontent.com/glincker/levelrail/main/docs/assets/og-home.png"
+  "date": "Dec 24",
+  "image": "https://github.com/glincker/levelrail/releases/download/v2.0.0/levelrail-2.0-cover.png"
  },
  {
-  "title": "Run your own apps on a Synology NAS with Levelrail",
-  "url": "https://dev.to/thegdsks/run-your-own-apps-on-a-synology-nas-with-levelrail-44l4",
+  "title": "Levelrail 2.0: a self-hosted Coolify alternative",
+  "url": "https://dev.to/thegdsks/levelrail-20-a-self-hosted-coolify-alternative-1bjn",
   "source": "dev.to",
-  "date": "Dec 22",
-  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fglincker%2Flevelrail%2Fmain%2Fdocs%2Fassets%2Fog-home.png"
+  "date": "Dec 24",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgithub.com%2Fglincker%2Flevelrail%2Freleases%2Fdownload%2Fv2.0.0%2Flevelrail-2.0-cover.png"
  },
  {
   "title": "Find brand SVG logos faster: brand-first search on theSVG",
