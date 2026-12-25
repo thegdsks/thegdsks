@@ -1,5 +1,12 @@
 [
  {
+  "title": "A bad release on your own server, caught and rolled back",
+  "url": "https://levelrail.com/blog/bad-release-rollback-video/",
+  "source": "levelrail.com",
+  "date": "Dec 25",
+  "image": "https://levelrail.com/videos/bad-release-rollback.jpg"
+ },
+ {
   "title": "Levelrail 2.0: a self-hosted Coolify alternative",
   "url": "https://thegdsks.com/writing/levelrail-20-a-self-hosted-coolify-alternative-1bjn",
   "source": "thegdsks.com",
@@ -12,12 +19,5 @@
   "source": "dev.to",
   "date": "Dec 24",
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fgithub.com%2Fglincker%2Flevelrail%2Freleases%2Fdownload%2Fv2.0.0%2Flevelrail-2.0-cover.png"
- },
- {
-  "title": "Find brand SVG logos faster: brand-first search on theSVG",
-  "url": "https://thesvg.org/blog/brand-first-icon-search",
-  "source": "thesvg.org",
-  "date": "Dec 22",
-  "image": "https://thesvg.org/og-image.png"
  }
 ]
