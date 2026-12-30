@@ -59,7 +59,7 @@
 Software architect and open source maintainer building developer infrastructure in public, used by millions of developers every month. Next up: robotics. Also found as [@thegdsks](https://thegdsks.com) and GDS K S. Tagline: Building What Matters.
 
 **Numbers, refreshed daily:** <!-- STATS:START -->
-`5.9K+ GitHub stars` | `787.8K+ monthly npm downloads` | `130+ packages` | `20.6M+ monthly jsDelivr hits`
+`5.9K+ GitHub stars` | `795.2K+ monthly npm downloads` | `130+ packages` | `20.6M+ monthly jsDelivr hits`
 <!-- STATS:END -->
 
 **Products**
