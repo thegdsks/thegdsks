@@ -24,7 +24,7 @@
 <summary><img src="profile/studio/out/header-releases.svg" alt="Recent releases" width="100%" /></summary>
 
 <!-- RELEASES:START -->
-<p align="center"><a href="https://github.com/glincker/levelrail/releases/tag/v2.1.5"><img src="profile/studio/out/release-0.svg" alt="Levelrail v2.1.5, Dec 29" width="33.3%" /></a><a href="https://github.com/glincker/theauth/releases/tag/v3.0.1"><img src="profile/studio/out/release-1.svg" alt="theAuth v3.0.1, Dec 26" width="33.3%" /></a><a href="https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.11"><img src="profile/studio/out/release-2.svg" alt="theSVG v4.1.11, Dec 26" width="33.3%" /></a></p>
+<p align="center"><a href="https://github.com/glincker/levelrail/releases/tag/v2.1.6"><img src="profile/studio/out/release-0.svg" alt="Levelrail v2.1.6, Dec 31" width="33.3%" /></a><a href="https://github.com/glincker/theauth/releases/tag/v3.0.1"><img src="profile/studio/out/release-1.svg" alt="theAuth v3.0.1, Dec 26" width="33.3%" /></a><a href="https://github.com/glincker/thesvg/releases/tag/thesvg%404.1.11"><img src="profile/studio/out/release-2.svg" alt="theSVG v4.1.11, Dec 26" width="33.3%" /></a></p>
 <!-- RELEASES:END -->
 
 </details>
@@ -33,7 +33,7 @@
 <summary><img src="profile/studio/out/header-writing.svg" alt="Latest writing" width="100%" /></summary>
 
 <!-- WRITING:START -->
-<p align="center"><a href="https://levelrail.com/blog/bad-release-rollback-video/"><img src="profile/studio/out/writing-0.svg" alt="A bad release on your own server, caught and rolled back" width="33.3%" /></a><a href="https://thegdsks.com/writing/levelrail-20-a-self-hosted-coolify-alternative-1bjn"><img src="profile/studio/out/writing-1.svg" alt="Levelrail 2.0: a self-hosted Coolify alternative" width="33.3%" /></a><a href="https://dev.to/thegdsks/levelrail-20-a-self-hosted-coolify-alternative-1bjn"><img src="profile/studio/out/writing-2.svg" alt="Levelrail 2.0: a self-hosted Coolify alternative" width="33.3%" /></a></p>
+<p align="center"><a href="https://thegdsks.com/writing/best-self-hosted-deployment-platform-for-2027-the-one-that-tells-you-why-it-broke-4n96"><img src="profile/studio/out/writing-0.svg" alt="Best Self-Hosted Deployment Platform for 2027: the One That Tells You Why It Broke" width="33.3%" /></a><a href="https://dev.to/thegdsks/best-self-hosted-deployment-platform-for-2027-the-one-that-tells-you-why-it-broke-4n96"><img src="profile/studio/out/writing-1.svg" alt="Best Self-Hosted Deployment Platform for 2027: the One That Tells You Why It Broke" width="33.3%" /></a><a href="https://levelrail.com/blog/bad-release-rollback-video/"><img src="profile/studio/out/writing-2.svg" alt="A bad release on your own server, caught and rolled back" width="33.3%" /></a></p>
 <!-- WRITING:END -->
 
 </details>
@@ -59,7 +59,7 @@
 Software architect and open source maintainer building developer infrastructure in public, used by millions of developers every month. Next up: robotics. Also found as [@thegdsks](https://thegdsks.com) and GDS K S. Tagline: Building What Matters.
 
 **Numbers, refreshed daily:** <!-- STATS:START -->
-`5.9K+ GitHub stars` | `795.2K+ monthly npm downloads` | `130+ packages` | `20.6M+ monthly jsDelivr hits`
+`5.9K+ GitHub stars` | `780.2K+ monthly npm downloads` | `130+ packages` | `20.5M+ monthly jsDelivr hits`
 <!-- STATS:END -->
 
 **Products**
